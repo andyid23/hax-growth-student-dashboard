@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "schema": "penilaian-siswa/v1",
+    "kelas": "403591003383",
+    "tugas": "Rekap semua tugas",
+    "generated": "2026-12-10T10:03:07Z"
+  },
+  "siswa": [
+    {
+      "nis": "stu-dab55319bbdd",
+      "nama": "stu-dab55319bbdd",
+      "skor": 90,
+      "level": "mahir",
+      "komponen": {
+        "kumpul": "1/4",
+        "tugas": 4
+      },
+      "audit": {
+        "late": 0,
+        "tungguReview": 2,
+        "kembali": 0
+      },
+      "remidi": false
+    },
+    {
+      "nis": "stu-6919c9fb0af9",
+      "nama": "stu-6919c9fb0af9",
+      "skor": 0,
+      "level": "perlu-bimbingan",
+      "komponen": {
+        "kumpul": "0/4",
+        "tugas": 4
+      },
+      "audit": {
+        "late": 0,
+        "tungguReview": 1,
+        "kembali": 0
+      },
+      "remidi": "Remidi latihan"
+    },
+    {
+      "nis": "stu-3ed65f59454b",
+      "nama": "stu-3ed65f59454b",
+      "skor": 48,
+      "level": "perlu-bimbingan",
+      "komponen": {
+        "kumpul": "1/4",
+        "tugas": 4
+      },
+      "audit": {
+        "late": 0,
+        "tungguReview": 0,
+        "kembali": 0
+      },
+      "remidi": "Remidi latihan"
+    }
+  ]
+}
