@@ -1,0 +1,10 @@
+HAX Growth Student Dashboard
+Copyright 2026 Andy Yulianto (repo ini) — lisensi Apache-2.0.
+
+Produk ini mengadaptasi materi dari HAXTheWeb (https://haxtheweb.org/):
+- Data: haxtheweb/praw, ecosystem/build/data/growth/ (snapshot statis)
+- Konvensi desain: sistem desain DDD dan tema www.hax.cloud (situs HAXcms)
+Kedua sumber berlisensi Apache-2.0 (https://github.com/haxtheweb/praw/blob/main/LICENSE).
+Perubahan dari sumber asli: terjemahan UI ke Bahasa Indonesia, komponen visual
+ditulis ulang sebagai starter tugas, data dipotret statis per snapshot.
+"Contoh jadi" <growth-chart> dan struktur tugas ditulis untuk repo ini.

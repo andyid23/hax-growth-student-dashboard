@@ -1,0 +1,75 @@
+/* global.css — gaya halaman starter. Semua nilai warna/ukuran lewat token DDD. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 var(--ddd-spacing-3);
+  font-family: var(--ddd-font-primary);
+  font-size: var(--ddd-font-size-md);
+  line-height: var(--ddd-line-height);
+  background: var(--ddd-bg);
+  color: var(--ddd-primary-text);
+}
+
+.site-header {
+  max-width: var(--ddd-max-width);
+  margin: 0 auto;
+  padding: var(--ddd-spacing-5) 0 var(--ddd-spacing-3);
+}
+.site-header h1 {
+  font-size: var(--ddd-font-size-xl);
+  margin: 0 0 var(--ddd-spacing-2);
+}
+.subtitle { color: inherit; opacity: 0.85; }
+
+main {
+  max-width: var(--ddd-max-width);
+  margin: 0 auto;
+  display: grid;
+  gap: var(--ddd-spacing-5);
+}
+main section {
+  padding: var(--ddd-spacing-4);
+  background: var(--ddd-bg-alt);
+  border: 1px solid var(--ddd-border);
+  border-radius: var(--ddd-radius);
+}
+main section h2 {
+  font-size: var(--ddd-font-size-lg);
+  margin: 0 0 var(--ddd-spacing-3);
+}
+
+.student-task {
+  border: 2px dashed var(--ddd-border);
+  border-radius: var(--ddd-radius);
+  padding: var(--ddd-spacing-3);
+  margin-bottom: var(--ddd-spacing-3);
+}
+.todo { color: var(--ddd-warning); font-style: italic; margin: var(--ddd-spacing-2) 0 0; }
+.error { color: var(--ddd-error); }
+.loading { opacity: 0.7; }
+
+.task-list code, .subtitle code { background: var(--ddd-bg); padding: 0 var(--ddd-spacing-1); border-radius: var(--ddd-radius); }
+
+svg .tick { font-size: 10px; fill: currentColor; }
+svg .caption { font-size: 11px; fill: currentColor; opacity: 0.8; }
+figure { margin: 0; }
+
+.site-footer {
+  max-width: var(--ddd-max-width);
+  margin: 0 auto;
+  padding: var(--ddd-spacing-4) 0 var(--ddd-spacing-5);
+  font-size: var(--ddd-font-size-sm);
+  opacity: 0.8;
+}
+
+/* Tersembunyi tapi tetap terbaca screen reader — pola wajib untuk semua chart siswa */
+.visually-hidden {
+  position: absolute;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}

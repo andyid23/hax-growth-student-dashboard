@@ -1,0 +1,56 @@
+/*
+ * ddd-tokens.css — SUBSET token desain DDD (Design, Develop, Deliver) milik
+ * ekosistem HAX, versi starter untuk tugas siswa.
+ *
+ * PENTING: nilai berikut adalah pendekatan starter, BUKAN salinan persis
+ * design-system resmi. Paket `@haxtheweb/ddd` tidak tersedia di npm/CDN,
+ * jadi bagian dari tugas siswa adalah mengekstraksi token asli dari CSS
+ * di www.hax.cloud (buka DevTools → Styles, cari `--ddd-`) dan mengisi nilai
+ * yang benar di sini. Catat sumbernya di README.md.
+ *
+ * Konvensi: token harus dipakai via var() — tidak ada angka/nama warna
+ * langsung di komponen (lihat skill hax-design-system).
+ */
+:root {
+  /* Warna inti HAX (dark base, sesuai identitas HAXTheWeb) */
+  --ddd-primary: #231f20;            /* hitam HAX pada logo — starter */
+  --ddd-primary-text: #ffffff;       /* teks di atas primary */
+  --ddd-accent: #41b6e6;             /* biru aksen HAX — starter */
+  --ddd-accent-contrast: #231f20;
+  --ddd-success: #2c7d5f;
+  --ddd-warning: #b87333;
+  --ddd-error: #b13434;
+
+  /* Netral & garis */
+  --ddd-bg: #ffffff;
+  --ddd-bg-alt: #f4f4f4;
+  --ddd-border: #d5d5d5;
+
+  /* Tipografi */
+  --ddd-font-primary: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --ddd-font-size-sm: 0.875rem;
+  --ddd-font-size-md: 1rem;
+  --ddd-font-size-lg: 1.25rem;
+  --ddd-font-size-xl: 1.75rem;
+  --ddd-line-height: 1.5;
+
+  /* Spasi & bentuk */
+  --ddd-spacing-1: 4px;
+  --ddd-spacing-2: 8px;
+  --ddd-spacing-3: 16px;
+  --ddd-spacing-4: 24px;
+  --ddd-spacing-5: 32px;
+  --ddd-radius: 4px;
+  --ddd-max-width: 960px;
+
+  /* Mode gelap (wajib ada di hasil siswa — lihat hax-theme-builder) */
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ddd-bg: #231f20;
+      --ddd-bg-alt: #2e2a2b;
+      --ddd-primary-text: #ffffff;
+      --ddd-border: #4a4445;
+      --ddd-accent: #41b6e6;
+    }
+  }
+}

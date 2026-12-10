@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Growth Dashboard — Tugas Siswa (adaptasi hax.cloud)</title>
+  <meta name="description" content="Dashboard growth hasil adaptasi data ekosistem HAX (hax.cloud). Tugas siswa: meniru dan mengembangkan visualisasinya.">
+  <link rel="stylesheet" href="src/styles/ddd-tokens.css">
+  <link rel="stylesheet" href="src/styles/global.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Dashboard Growth HAX</h1>
+    <p class="subtitle">
+      Adaptasi dari <a href="https://www.hax.cloud/">hax.cloud</a> — data dari
+      <a href="https://github.com/haxtheweb/praw">haxtheweb/praw</a> <code>ecosystem/build/data/growth/</code>.
+      Starter ini menyediakan <strong>1 contoh yang sudah jalan</strong> dan
+      <strong>4 komponen tugas siswa</strong> (lihat <a href="docs/brief-tugas.md">brief-tugas.md</a>).
+    </p>
+  </header>
+
+  <main>
+    <section aria-labelledby="contoh-heading">
+      <h2 id="contoh-heading">Contoh jadi: GrowthChart</h2>
+      <growth-chart series="commits"></growth-chart>
+    </section>
+
+    <section aria-labelledby="tugas-heading">
+      <h2 id="tugas-heading">Tugas siswa — lengkapi 4 komponen ini</h2>
+      <ol class="task-list">
+        <li><code>&lt;element-explorer&gt;</code> — elements.json → kartu bisa difilter</li>
+        <li><code>&lt;theme-gallery&gt;</code> — themes.json → galeri tema</li>
+        <li><code>&lt;repo-map&gt;</code> — repos.json → peta repositori</li>
+        <li><code>&lt;contributor-wall&gt;</code> — contributors.json → dinding kontributor</li>
+      </ol>
+      <element-explorer></element-explorer>
+      <theme-gallery></theme-gallery>
+      <repo-map></repo-map>
+      <contributor-wall></contributor-wall>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Data &amp; desain adaptasi dari HAXTheWeb (haxtheweb/praw), lisensi
+      <a href="LICENSE">Apache-2.0</a>. Lihat <a href="NOTICE">NOTICE</a>.
+    </p>
+  </footer>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
