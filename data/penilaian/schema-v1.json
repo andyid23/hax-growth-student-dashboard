@@ -1,0 +1,57 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "penilaian-siswa/v1",
+  "title": "Payload penilaian tugas siswa (agregat per kelas per tugas)",
+  "description": "Skema payload untuk komponen <student-report>. Diselaraskan dengan skill jurnal-penilaian-siswa: JSON per siswa (nis, nama, tugas, tanggal, level mahir|cukup|perlu-bimbingan, skor 0-100, catatan, bukti, remidi) dijurnal satu file per siswa; file ini adalah AGREGAT satu kelas per tugas yang bisa digenerate dari jurnal-jurnal itu. Validasi: npx ajv validate -s schema-v1.json -d contoh.json",
+  "type": "object",
+  "required": ["meta", "siswa"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["schema", "kelas", "tugas"],
+      "properties": {
+        "schema": { "const": "penilaian-siswa/v1" },
+        "kelas": { "type": "string" },
+        "tugas": { "type": "string" },
+        "generated": { "type": "string" }
+      }
+    },
+    "siswa": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["nis", "nama", "level", "skor"],
+        "properties": {
+          "nis": { "type": "string" },
+          "nama": { "type": "string" },
+          "tanggal": { "type": "string" },
+          "level": { "enum": ["mahir", "cukup", "perlu-bimbingan"] },
+          "skor": { "type": "integer", "minimum": 0, "maximum": 100 },
+          "bloom": {
+            "type": "object",
+            "description": "Skor per level Bloom sesuai rubrik docs/brief-tugas.md (Remember 5% … Create 20%)",
+            "properties": {
+              "remember": { "type": "integer", "minimum": 0, "maximum": 100 },
+              "understand": { "type": "integer", "minimum": 0, "maximum": 100 },
+              "apply": { "type": "integer", "minimum": 0, "maximum": 100 },
+              "analyze": { "type": "integer", "minimum": 0, "maximum": 100 },
+              "evaluate": { "type": "integer", "minimum": 0, "maximum": 100 },
+              "create": { "type": "integer", "minimum": 0, "maximum": 100 }
+            }
+          },
+          "komponen": {
+            "type": "object",
+            "additionalProperties": { "enum": ["done", "partial", "todo"] }
+          },
+          "audit": {
+            "type": "object",
+            "additionalProperties": { "enum": ["compliant", "partial", "non-compliant"] }
+          },
+          "catatan": { "type": "string" },
+          "bukti": { "type": "array", "items": { "type": "string" } },
+          "remidi": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

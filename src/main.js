@@ -7,6 +7,7 @@ import './components/ElementExplorer.js';
 import './components/ThemeGallery.js';
 import './components/RepoMap.js';
 import './components/ContributorWall.js';
+import './components/StudentReport.js';
 
 // Debug helper untuk siswa (cek di console: window.__GROWTH__).
 import { loadJSON } from './utils/loadJSON.js';

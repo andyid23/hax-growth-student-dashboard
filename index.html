@@ -38,6 +38,17 @@
       <repo-map></repo-map>
       <contributor-wall></contributor-wall>
     </section>
+
+    <section aria-labelledby="guru-heading">
+      <h2 id="guru-heading">Panel guru: rekap penilaian (komponen jadi, bukan tugas siswa)</h2>
+      <p>
+        Membaca <code>data/penilaian/contoh.json</code> (skema <code>penilaian-siswa/v1</code>) —
+        format selaras dengan jurnal penilaian per siswa. Guru menimpa file itu dengan
+        payload kelas asli, atau menambah file kelas lain:
+        <code>&lt;student-report payload="penilaian/kelas-xrpl1"&gt;</code>
+      </p>
+      <student-report></student-report>
+    </section>
   </main>
 
   <footer class="site-footer">

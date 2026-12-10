@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "schema": "penilaian-siswa/v1",
+    "kelas": "X RPL 1 (CONTOH — ganti dengan data kelas asli)",
+    "tugas": "dashboard-growth",
+    "generated": "2026-12-10"
+  },
+  "siswa": [
+    {
+      "nis": "12345",
+      "nama": "Budi (contoh)",
+      "tanggal": "2026-12-10",
+      "level": "mahir",
+      "skor": 88,
+      "bloom": { "remember": 90, "understand": 85, "apply": 95, "analyze": 80, "evaluate": 85, "create": 90 },
+      "komponen": { "element-explorer": "done", "theme-gallery": "done", "repo-map": "partial", "contributor-wall": "done" },
+      "audit": { "a11y": "compliant", "udl": "partial", "multimedia": "partial" },
+      "catatan": "4 komponen jalan, visual baru memakai data contributors.json dengan tabel aksesibel.",
+      "bukti": ["pages/dashboard/index.html", "commit f1dca24"],
+      "remidi": null
+    },
+    {
+      "nis": "12346",
+      "nama": "Sinta (contoh)",
+      "tanggal": "2026-12-10",
+      "level": "cukup",
+      "skor": 72,
+      "bloom": { "remember": 80, "understand": 75, "apply": 70, "analyze": 65, "evaluate": 70, "create": 60 },
+      "komponen": { "element-explorer": "done", "theme-gallery": "partial", "repo-map": "todo", "contributor-wall": "partial" },
+      "audit": { "a11y": "partial", "udl": "partial", "multimedia": "non-compliant" },
+      "catatan": "Tabel data tersembunyi dihapus pada repo-map — masuk remidi.",
+      "bukti": ["commit abc5678"],
+      "remidi": "Kembalikan tabel tersembunyi + aria-label pada visual repo-map"
+    },
+    {
+      "nis": "12347",
+      "nama": "Andi (contoh)",
+      "tanggal": "2026-12-10",
+      "level": "perlu-bimbingan",
+      "skor": 45,
+      "bloom": { "remember": 60, "understand": 50, "apply": 40, "analyze": 30, "evaluate": 30, "create": 20 },
+      "komponen": { "element-explorer": "partial", "theme-gallery": "todo", "repo-map": "todo", "contributor-wall": "todo" },
+      "audit": { "a11y": "non-compliant", "udl": "non-compliant", "multimedia": "non-compliant" },
+      "catatan": "Hanya element-explorer sebagian; data masih mirror tanpa atribusi.",
+      "bukti": ["commit def9012"],
+      "remidi": "Ikuti pola GrowthChart.js: loadJSON + render + tabel tersembunyi"
+    }
+  ]
+}
