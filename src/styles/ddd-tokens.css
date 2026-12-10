@@ -24,7 +24,10 @@
   /* Netral & garis */
   --ddd-bg: #ffffff;
   --ddd-bg-alt: #f4f4f4;
+  --ddd-text: #231f20;   /* teks di atas bg/bg-alt — WAJIB, hasil audit WCAG 1.4.3 */
+  --ddd-text-muted: #4a4445;
   --ddd-border: #d5d5d5;
+  --ddd-warning-text: #8a571f;  /* 5.5:1 di atas bg-alt — hasil audit, naik dari #b87333 (3.45:1) */
 
   /* Tipografi */
   --ddd-font-primary: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -48,8 +51,10 @@
     :root {
       --ddd-bg: #231f20;
       --ddd-bg-alt: #2e2a2b;
-      --ddd-primary-text: #ffffff;
+      --ddd-text: #ffffff;
+      --ddd-text-muted: #b8b0b1;
       --ddd-border: #4a4445;
+      --ddd-warning-text: #d9a05f;
       --ddd-accent: #41b6e6;
     }
   }

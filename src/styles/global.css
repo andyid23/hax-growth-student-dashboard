@@ -8,7 +8,7 @@ body {
   font-size: var(--ddd-font-size-md);
   line-height: var(--ddd-line-height);
   background: var(--ddd-bg);
-  color: var(--ddd-primary-text);
+  color: var(--ddd-text);
 }
 
 .site-header {
@@ -45,7 +45,7 @@ main section h2 {
   padding: var(--ddd-spacing-3);
   margin-bottom: var(--ddd-spacing-3);
 }
-.todo { color: var(--ddd-warning); font-style: italic; margin: var(--ddd-spacing-2) 0 0; }
+.todo { color: var(--ddd-warning-text); font-style: italic; margin: var(--ddd-spacing-2) 0 0; }
 .error { color: var(--ddd-error); }
 .loading { opacity: 0.7; }
 
